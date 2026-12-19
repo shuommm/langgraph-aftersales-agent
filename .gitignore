@@ -1,0 +1,20 @@
+# 环境变量与密钥（严禁提交）
+.env
+.env.local
+
+# SQLite 本地断点存档数据库
+*.db
+*.db-shm
+*.db-wal
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE 与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
